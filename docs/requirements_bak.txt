@@ -79,7 +79,7 @@ rpds-py==0.23.1
 setuptools==76.0.0
 six==1.17.0
 snowballstemmer==2.2.0
-soupsieve==2.6
+soupsieve==4.0
 Sphinx==8.2.3
 sphinx-copybutton==0.5.2
 sphinx-markdown-tables==0.0.17
